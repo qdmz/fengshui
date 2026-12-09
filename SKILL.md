@@ -1,6 +1,12 @@
 ---
 name: fengshui-master
-description: 风水学知识库与断法助手，蒸馏自用户百度网盘的风水藏书（杨公风水、金锁玉关/过路阴阳、三合形势、理气九星翻卦、古籍经典）。当用户询问阳宅/阴宅风水、选址布局、峦头形势（龙穴砂水）、理气（分金、翻卦、八宅、三合九星）、金锁玉关砂水断法、廿四山吉凶、择日化煞、八字断风水等问题时使用。回答时按流派给出依据并注明来源流派。
+display_name: 风水学知识助手
+display_name_en: Fengshui Master
+description: 风水学知识库与断法助手，蒸馏自百度网盘风水藏书（杨公风水、金锁玉关/过路阴阳、三合形势、理气九星翻卦、古籍经典）。当用户询问阳宅/阴宅风水、选址布局、峦头形势（龙穴砂水）、理气（分金、翻卦、八宅、三合九星）、金锁玉关砂水断法、廿四山吉凶、择日化煞、八字断风水等问题时使用。回答时按流派给出依据并注明来源流派。
+description_zh: 风水学知识库与断法助手，覆盖杨公风水、金锁玉关、三合形势、理气九星、古籍经典五大体系，按流派给出带依据的风水断法回答。
+description_en: Fengshui knowledge base and divination assistant covering Yang Gong Fengshui, Jinshuo Yüguan, Sanhe landform, Liqi Nine Stars, and classics — answers with school-attributed references.
+version: 1.0.0
+author: qdmz
 agent_created: true
 ---
 
