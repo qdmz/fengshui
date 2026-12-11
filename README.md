@@ -1,4 +1,4 @@
-# fengshui-master
+# fengshui-master-assistant
 
 风水学知识库与断法助手 —— 一个 WorkBuddy Skill，蒸馏自百度网盘「我的资源」目录的风水藏书，覆盖杨公风水、金锁玉关（过路阴阳）、三合形势派、理气九星翻卦、古籍经典五大体系。
 
@@ -32,11 +32,11 @@ fengshui-master/
 
 ```bash
 # 1. 解压/克隆本仓库到技能目录
-git clone https://github.com/qdmz/fengshui-master.git
-cp -r fengshui-master ~/.workbuddy/skills/
+git clone https://github.com/qdmz/fengshui.git
+cp -r fengshui ~/.workbuddy/skills/
 
 # 2. 确认结构（Windows 路径示例）
-#    C:\Users\<用户名>\.workbuddy\skills\fengshui-master\
+#    C:\Users\<用户名>\.workbuddy\skills\fengshui\
 #    ├── SKILL.md
 #    └── references\01~06*.md
 ```
@@ -63,15 +63,17 @@ cp -r fengshui-master ~/.workbuddy/skills/
 
 ### 资料扩充（蒸馏流水线）
 
-技能内置了源书目索引 `references/06-source-index.md`，网盘接口每日配额约 200 页/20 文件，可逐日扩充：
+技能内置了源书目索引 `references/06-source-index.md`，网盘接口每日配额约 200 页/20 文件，可逐日扩充（已配置每日 09:00 自动任务）：
 
 1. 用百度网盘 MCP 的 `file_content_create`（正文直读，单次≤5文件、单文件≤100MB）按索引里的 fsid 创建读取任务
 2. 新读到的内容蒸馏后追加进对应 reference，注明来源书名
 3. 同步更新 `06-source-index.md` 的"已蒸馏"表
+4. **同步更新本 README** 的「蒸馏来源」表，保持文档与 references 进度一致
+5. 每次扩充后推送 GitHub 备份（`git -c http.sslVerify=false push`，沙箱代理下需临时关闭 SSL 校验）
 
-> 注意：扫描版 PDF（无文字层）和超 100MB 的大部头需先下载到本机再解析；接口配额每日 0 点重置。
+> 注意：扫描版 PDF（无文字层，需分享链接下载后 OCR）和超 100MB 的大部头需走下载通道；接口配额每日 0 点重置。
 
-## 蒸馏来源（已入库）
+## 蒸馏来源（已入库 23 本，持续扩充中）
 
 | 资料 | 蒸馏去向 |
 |---|---|
@@ -81,9 +83,11 @@ cp -r fengshui-master ~/.workbuddy/skills/
 | 三合风水教程.doc | 01 |
 | 刘化庆《杨公风水学精髓》.doc | 04 |
 | 入地眼图说全书（古籍） | 02、03 |
-| 陈益峰风水地理形势总论 | 02 |
+| 陈益峰：风水地理形势总论 | 02 |
+| 陈益峰系列 16 篇（铁口神断、呼形喝象、鲁班经、路冲、迁坟、择日、八宫煞气、八字断风水、平洋千金诀等） | 02、05 |
+| 秘传风水镇宅灵物和辅助物.doc | 05 |
 
-完整书目（含待扩充清单）见 `references/06-source-index.md`。
+完整书目（含待扩充清单与扫描版说明）见 `references/06-source-index.md`。
 
 ## 免责声明
 
