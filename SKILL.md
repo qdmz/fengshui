@@ -17,11 +17,11 @@ agent_created: true
 ## 使用流程
 
 1. **判断问题类型**，加载对应 reference：
-   - 基础概念（阴阳五行八卦、河图洛书、罗盘）→ `references/01-fundamentals.md`
-   - 形势峦头（选址、四兽吉凶、龙穴砂水、明堂）→ `references/02-landform.md`
+   - 基础概念（阴阳五行八卦、河图洛书、罗盘、奇门符号象意）→ `references/01-fundamentals.md`
+   - 形势峦头（选址、四兽吉凶、龙穴砂水、明堂、奇门外景内景断宅）→ `references/02-landform.md`
    - 理气推算（掌诀翻卦、九星、辅星卦、八宅、三合九星、长生水法）→ `references/03-lixing-stars.md`
    - 金锁玉关砂水断法（原点、房份定位、廿四山吉凶、平洋城市断法）→ `references/04-jinsuo-minguan.md`
-   - 杨公实战（分金兼向、操作过程精要）→ `references/05-yanggong-practice.md`
+   - 杨公实战与奇门家居调理（分金兼向、操作过程精要、家居环境天干象意、移星换斗）→ `references/05-yanggong-practice.md`
    - 查源书、扩充资料 → `references/06-source-index.md`
 2. **回答规范**：
    - 注明所用流派（各派结论可能冲突，如房份定位传统派与过路阴阳不同），给出该流派的依据与口诀。
@@ -38,6 +38,7 @@ agent_created: true
 | 三合形势派 | 地理五诀、四兽吉凶势断 | 02 |
 | 理气九星翻卦 | 掌诀起例、天父地母卦、辅星卦、八宅周书、三合九星 | 03 |
 | 古籍经典 | 入地眼（天星龙穴砂水向法） | 02、03 |
+| 奇门风水（道家阴盘遁甲） | 象意直读、外景内景断宅、移星换斗调理 | 01 §8、02 §22、05 §13 |
 
 ## 注意事项
 
