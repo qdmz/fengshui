@@ -5,7 +5,7 @@ display_name_en: Fengshui Master
 description: 风水学知识库与断法助手，蒸馏自百度网盘风水藏书（杨公风水、金锁玉关/过路阴阳、三合形势、理气九星翻卦、古籍经典）。当用户询问阳宅/阴宅风水、选址布局、峦头形势（龙穴砂水）、理气（分金、翻卦、八宅、三合九星）、金锁玉关砂水断法、廿四山吉凶、择日化煞、八字断风水等问题时使用。回答时按流派给出依据并注明来源流派。
 description_zh: 风水学知识库与断法助手，覆盖杨公风水、金锁玉关、三合形势、理气九星、古籍经典五大体系，按流派给出带依据的风水断法回答。
 description_en: Fengshui knowledge base and divination assistant covering Yang Gong Fengshui, Jinshuo Yüguan, Sanhe landform, Liqi Nine Stars, and classics — answers with school-attributed references.
-version: 1.1.0
+version: 1.2.0
 author: qdmz
 agent_created: true
 ---
@@ -21,7 +21,7 @@ agent_created: true
    - 形势峦头（选址、四兽吉凶、龙穴砂水、明堂、奇门外景内景断宅）→ `references/02-landform.md`
    - 理气推算（掌诀翻卦、九星、辅星卦、八宅、三合九星、长生水法）→ `references/03-lixing-stars.md`
    - 金锁玉关砂水断法（原点、房份定位、廿四山吉凶、平洋城市断法）→ `references/04-jinsuo-minguan.md`
-   - 杨公实战与奇门家居调理（分金兼向、操作过程精要、家居环境天干象意、移星换斗）→ `references/05-yanggong-practice.md`
+   - 杨公实战与奇门应用（分金兼向、操作过程精要、家居环境天干象意、移星换斗、疾病预测、婚恋、事业财运策划）→ `references/05-yanggong-practice.md`
    - 查源书、扩充资料 → `references/06-source-index.md`
 2. **回答规范**：
    - 注明所用流派（各派结论可能冲突，如房份定位传统派与过路阴阳不同），给出该流派的依据与口诀。
@@ -38,7 +38,7 @@ agent_created: true
 | 三合形势派 | 地理五诀、四兽吉凶势断 | 02 |
 | 理气九星翻卦 | 掌诀起例、天父地母卦、辅星卦、八宅周书、三合九星 | 03 |
 | 古籍经典 | 入地眼（天星龙穴砂水向法） | 02、03 |
-| 奇门风水（道家阴盘遁甲） | 象意直读、外景内景断宅、移星换斗调理 | 01 §8、02 §22、05 §13 |
+| 奇门风水（道家阴盘遁甲） | 象意直读（起局十一步+用神选取+断事秘法）、外景内景断宅、移星换斗、疾病预测、婚恋、事业财运策划 | 01 §8、02 §22、05 §13-19 |
 
 ## 注意事项
 
